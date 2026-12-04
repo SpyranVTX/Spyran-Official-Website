@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SPYRAN - Official</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    min-height: 100vh;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+/* PRESENTAZIONE */
+
+.hero {
+    min-height: 65vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+h1 {
+    color: #39ff14;
+    font-family: Impact, sans-serif;
+    font-size: clamp(65px, 15vw, 150px);
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: -5px;
+    transform: rotate(-5deg);
+    -webkit-text-stroke: 2px white;
+    text-shadow:
+        4px 4px 0 #087b19,
+        8px 8px 0 #064d12,
+        0 0 20px #39ff14,
+        0 0 40px #168b20;
+    animation: graffiti 2s infinite alternate;
+}
+
+.subtitle {
+    margin-top: 35px;
+    color: #aaa;
+    letter-spacing: 5px;
+    font-size: 14px;
+}
+
+.line {
+    width: 120px;
+    height: 3px;
+    background: #39ff14;
+    margin-top: 30px;
+    box-shadow: 0 0 15px #39ff14;
+}
+
+@keyframes graffiti {
+    from {
+        transform: rotate(-5deg) scale(1);
+    }
+    to {
+        transform: rotate(-3deg) scale(1.05);
+    }
+}
+
+/* MENU PRINCIPALE */
+
+.sections {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 35px 20px 60px;
+}
+
+.section-title {
+    text-align: center;
+    font-family: Impact, sans-serif;
+    font-size: 35px;
+    color: #39ff14;
+    margin-bottom: 30px;
+    text-shadow: 0 0 12px #39ff14;
+}
+
+.section-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+    margin-bottom: 18px;
+    background: #101010;
+    border: 1px solid #333;
+    border-left: 4px solid #39ff14;
+    border-radius: 5px;
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+.section-card:hover {
+    background: #171f17;
+    border-color: #39ff14;
+    transform: translateX(7px);
+    box-shadow: 0 0 15px #39ff1430;
+}
+
+.card-name {
+    font-family: Impact, sans-serif;
+    font-size: 25px;
+    letter-spacing: 2px;
+}
+
+.arrow {
+    color: #39ff14;
+    font-size: 30px;
+    transition: 0.3s;
+}
+
+.section-card:hover .arrow {
+    transform: translateX(8px);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    color: #555;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<main>
+
+    <section class="hero">
+
+        <h1>SPYRAN</h1>
+
+        <p class="subtitle">
+            WELCOME TO MY WORLD.
+        </p>
+
+        <div class="line"></div>
+
+    </section>
+
+    <section class="sections">
+
+        <h2 class="section-title">EXPLORE MY WORLD</h2>
+
+        <a href="completamenti.html" class="section-card">
+            <span class="card-name">COMPLETAMENTI</span>
+            <span class="arrow">→</span>
+        </a>
+
+        <a href="https://gdbrowser.com/u/SpyranVTX" class="section-card">
+            <span class="card-name">PROFILO GEOMETRY DASH</span>
+            <span class="arrow">→</span>
+        </a>
+
+        <a href="https://www.youtube.com/@SpyranVTX"
+   class="section-card"
+   target="_blank"
+   rel="noopener">
+
+            <span class="card-name">YOUTUBE</span>
+            <span class="arrow">→</span>
+
+       </a>
+
+    </section>
+
+</main>
+
+<footer>
+    © 2026 SPYRAN - ALL RIGHTS RESERVED
+</footer>
+
+</body>
+</html>

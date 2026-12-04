@@ -1,0 +1,463 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SPYRAN - Completamenti</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #000;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+/* TITOLO */
+
+header {
+    text-align: center;
+    padding: 55px 20px 35px;
+}
+
+h1 {
+    color: #39ff14;
+    font-family: Impact, sans-serif;
+    font-size: clamp(45px, 10vw, 85px);
+    font-style: italic;
+    text-shadow:
+        3px 3px 0 #087b19,
+        0 0 20px #39ff14;
+}
+
+.subtitle {
+    color: #aaa;
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+/* CONTENUTO */
+
+.completions {
+    max-width: 850px;
+    margin: auto;
+    padding: 20px;
+}
+
+.demon-category {
+    background: #101010;
+    border: 1px solid #333;
+    border-left: 4px solid #39ff14;
+    border-radius: 5px;
+    padding: 25px;
+    margin-bottom: 22px;
+    transition: 0.3s;
+}
+
+.demon-category:hover {
+    border-color: #39ff14;
+    box-shadow: 0 0 15px #39ff1430;
+    transform: translateX(5px);
+}
+
+.demon-category h2 {
+    color: #39ff14;
+    font-family: Impact, sans-serif;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.demon-category ul {
+    list-style: none;
+}
+
+.demon-category li {
+    padding: 11px 5px;
+    border-bottom: 1px solid #252525;
+    color: #ddd;
+    font-size: 16px;
+}
+
+.demon-category li:last-child {
+    border-bottom: none;
+}
+
+/* NOTA VIDEO */
+
+.video-note {
+    text-align: center;
+    color: #777;
+    font-size: 13px;
+    font-style: italic;
+    margin: 35px 0;
+}
+
+/* VIDEO SHOWCASE */
+
+.video-section {
+    margin-top: 60px;
+    margin-bottom: 60px;
+}
+
+.video-title {
+    text-align: center;
+    color: #39ff14;
+    font-family: Impact, sans-serif;
+    font-size: 38px;
+    margin-bottom: 30px;
+    text-shadow: 0 0 12px #39ff14;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.video-card {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border: 1px solid #333;
+    border-radius: 6px;
+    background: #101010;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.video-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+
+.video-card:hover {
+    border-color: #39ff14;
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px #39ff1440;
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #ff0000;
+    color: white;
+    font-size: 25px;
+    padding: 10px 19px;
+    border-radius: 12px;
+}
+
+.video-label {
+    display: block;
+    padding: 12px;
+    color: white;
+    font-family: Impact, sans-serif;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #555;
+    font-size: 12px;
+}
+  
+/* HARDEST STATISTICS */
+
+.hardest-grid {
+    display: flex;
+    justify-content: center;
+}
+
+.hardest-grid .video-card {
+    width: 100%;
+    max-width: 600px;
+}
+
+.hardest-grid .video-label {
+    font-size: 22px;
+    padding: 18px;
+}
+
+.hardest-grid .play-button {
+    font-size: 32px;
+    padding: 14px 25px;
+}
+
+.hardest-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+    max-width: 700px;
+    margin: 30px auto 0;
+}
+
+.stat-box {
+    background: #101010;
+    border: 1px solid #333;
+    border-bottom: 3px solid #39ff14;
+    border-radius: 6px;
+    padding: 22px 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.stat-box:hover {
+    border-color: #39ff14;
+    box-shadow: 0 0 15px #39ff1430;
+    transform: translateY(-4px);
+}
+
+.stat-number {
+    display: block;
+    color: #39ff14;
+    font-family: Impact, sans-serif;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.stat-label {
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>DEMON COMPLETATI</h1>
+    <p class="subtitle">NORMAL MODE</p>
+</header>
+
+<main class="completions">
+
+    <div class="demon-category">
+        <h2>EASY DEMON</h2>
+        <ul>
+            <li>The Nightmare</li>
+            <li>ISpyWithMyLittleEye</li>
+            <li>The Lightning Road</li>
+            <li>Platinum Adventure</li>
+            <li>Demon Mixed</li>
+            <li>Shiver</li>
+            <li>Blue Hell</li>
+            <li>Microphone</li>
+        </ul>
+    </div>
+
+    <div class="demon-category">
+        <h2>MEDIUM DEMON</h2>
+        <ul>
+            <li>Skeletal Shenanigans</li>
+        </ul>
+    </div>
+
+    <div class="demon-category">
+        <h2>HARD DEMON</h2>
+        <ul>
+            <li>Troll Madness</li>
+        </ul>
+    </div>
+
+    <p class="video-note">
+        Alcuni video devono ancora essere fatti.
+    </p>
+
+<section class="video-section">
+
+    <h2 class="video-title">VIDEO SHOWCASE</h2>
+
+    <div class="video-grid">
+
+        <a class="video-card" href="https://youtu.be/0kQW23moaEs" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/0kQW23moaEs/hqdefault.jpg" alt="Video 1">
+            <span class="play-button">▶</span>
+            <span class="video-label">Crash</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/isVXdV11Aik" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/isVXdV11Aik/hqdefault.jpg" alt="Video 2">
+            <span class="play-button">▶</span>
+            <span class="video-label">Shock</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/8f27735_eiw" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/8f27735_eiw/hqdefault.jpg" alt="Video 3">
+            <span class="play-button">▶</span>
+            <span class="video-label">Frontline Full</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/G8jJBFmta0U" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/G8jJBFmta0U/hqdefault.jpg" alt="Video 4">
+            <span class="play-button">▶</span>
+            <span class="video-label">Shiver</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/qbDaejcvlJ0" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/qbDaejcvlJ0/hqdefault.jpg" alt="Video 5">
+            <span class="play-button">▶</span>
+            <span class="video-label">Stay All Night</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/pOuIWcCkSEE" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/pOuIWcCkSEE/hqdefault.jpg" alt="Video 6">
+            <span class="play-button">▶</span>
+            <span class="video-label">UpMix</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/l2Nbuvu3x9Y" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/l2Nbuvu3x9Y/hqdefault.jpg" alt="Video 7">
+            <span class="play-button">▶</span>
+            <span class="video-label">Fort Funk</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/XEeZKavt3AM" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/XEeZKavt3AM/hqdefault.jpg" alt="Video 8">
+            <span class="play-button">▶</span>
+            <span class="video-label">Dash</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/S5rZ5scCS1A" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/S5rZ5scCS1A/hqdefault.jpg" alt="Video 9">
+            <span class="play-button">▶</span>
+            <span class="video-label">Microphone</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/uC_HfhZt1gQ" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/uC_HfhZt1gQ/hqdefault.jpg" alt="Video 10">
+            <span class="play-button">▶</span>
+            <span class="video-label">Going Ghost</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/Xhl0PFfy2dk" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/Xhl0PFfy2dk/hqdefault.jpg" alt="Video 11">
+            <span class="play-button">▶</span>
+            <span class="video-label">Butsed</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/HrsfzhNo774" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/HrsfzhNo774/hqdefault.jpg" alt="Video 12">
+            <span class="play-button">▶</span>
+            <span class="video-label">Troll Madness</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/FyvOwiMxWJw" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/FyvOwiMxWJw/hqdefault.jpg" alt="Video 13">
+            <span class="play-button">▶</span>
+            <span class="video-label">Deadbeat</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/hrWl3ij9wtw" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/hrWl3ij9wtw/hqdefault.jpg" alt="Video 14">
+            <span class="play-button">▶</span>
+            <span class="video-label">Accelerate</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/4x75Qr14lo0" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/4x75Qr14lo0/hqdefault.jpg" alt="Video 15">
+            <span class="play-button">▶</span>
+            <span class="video-label">Not A Monochrome Level</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/eY_e2aEu5tE" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/eY_e2aEu5tE/hqdefault.jpg" alt="Video 16">
+            <span class="play-button">▶</span>
+            <span class="video-label">Spooky Hour</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/Sf8oVTJQMlY" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/Sf8oVTJQMlY/hqdefault.jpg" alt="Video 17">
+            <span class="play-button">▶</span>
+            <span class="video-label">Skeletal Shenanigans</span>
+        </a>
+
+        <a class="video-card" href="https://youtu.be/uVhc3qLwu5Y" target="_blank" rel="noopener">
+            <img src="https://img.youtube.com/vi/uVhc3qLwu5Y/hqdefault.jpg" alt="Video 18">
+            <span class="play-button">▶</span>
+            <span class="video-label">Studiopolis Zone</span>
+        </a>
+
+    </div>
+
+</section>
+
+
+    <h2 class="video-title">IL MIO HARDEST</h2>
+
+    <div class="hardest-grid">
+
+        <a class="video-card"
+           href="https://youtu.be/HrsfzhNo774"
+           target="_blank"
+           rel="noopener">
+
+            <img src="https://img.youtube.com/vi/HrsfzhNo774/hqdefault.jpg"
+                 alt="Troll Madness">
+
+            <span class="play-button">▶</span>
+            <span class="video-label">TROLL MADNESS</span>
+
+        </a>
+
+    </div>
+
+    <div class="hardest-stats">
+
+        <div class="stat-box">
+            <span class="stat-number">921</span>
+            <span class="stat-label">Tentativi totali</span>
+        </div>
+
+        <div class="stat-box">
+            <span class="stat-number">18.744</span>
+            <span class="stat-label">Jump totali</span>
+        </div>
+
+        <div class="stat-box">
+            <span class="stat-number">83%</span>
+            <span class="stat-label">New Best prima del 100%</span>
+        </div>
+
+        <div class="stat-box">
+            <span class="stat-number">920</span>
+            <span class="stat-label"> Morti Totali</span>
+        </div>
+
+        <div class="stat-box">
+            <span class="stat-number">16 agosto
+              2026</span>
+            <span class="stat-label">Data del completamento</span>
+        </div>
+
+    </div>
+
+</>
+
+
+</main>
+
+<footer>
+    © 2026 SPYRAN - ALL RIGHTS RESERVED
+</footer>
+
+</body>
+</html>
